@@ -1,0 +1,39 @@
+name: Project feedback
+description: Give concrete feedback on a public-safe project artifact.
+title: "[Project Feedback]: "
+labels: ["project-feedback"]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project area
+      options:
+        - AI Paper Agent
+        - Future OS
+        - Microstructure OS
+        - Full Stack OS
+        - GitHub Profile / Portfolio
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What is unclear, weak, risky or worth improving?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: What would make the artifact clearer, more credible or easier to inspect?
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_safe
+    attributes:
+      label: Public-safe check
+      options:
+        - label: This issue does not include private data, credentials or proprietary material.
+          required: true

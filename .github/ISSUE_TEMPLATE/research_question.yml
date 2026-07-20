@@ -1,0 +1,40 @@
+name: Research question
+description: Ask a public-safe AI, quant or engineering research question.
+title: "[Research]: "
+labels: ["research-question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Ask one focused question.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What public-safe context should be considered?
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - AI Agents
+        - Quant Research
+        - Market Microstructure
+        - Futures Research
+        - Full-Stack Systems
+        - Developer Tools
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_safe
+    attributes:
+      label: Public-safe check
+      options:
+        - label: This question does not include private data, credentials or proprietary material.
+          required: true

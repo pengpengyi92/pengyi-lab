@@ -1,0 +1,39 @@
+name: Mock review request
+description: Request a focused mock review question or project defense critique.
+title: "[Mock Review]: "
+labels: ["mock-review"]
+body:
+  - type: dropdown
+    id: target
+    attributes:
+      label: Review target
+      options:
+        - CV bullet
+        - Project defense
+        - Code reading
+        - System design
+        - Frontend / portfolio artifact
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      description: What should be reviewed or stress-tested?
+    validations:
+      required: true
+  - type: textarea
+    id: expected_output
+    attributes:
+      label: Expected output
+      description: What kind of feedback would be useful?
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_safe
+    attributes:
+      label: Public-safe check
+      options:
+        - label: This request does not include private data, credentials or proprietary material.
+          required: true
