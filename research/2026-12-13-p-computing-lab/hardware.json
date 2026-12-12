@@ -1,0 +1,127 @@
+{
+  "title": "P Computing Lab hardware registry v0.1",
+  "timestamp": "2026-12-13T04:27:00+08:00",
+  "notice": "Virtual educational exhibit, not an owned inventory. Candidate entries are not confirmed experiment hardware. Geometry illustrative, not dimensionally accurate.",
+  "hardware": [
+    {
+      "name": "RTX 5090",
+      "memory": 32,
+      "memory_type": "GDDR7",
+      "architecture": "Blackwell",
+      "runtime": "CUDA",
+      "form": "desktop",
+      "paper": "DeltaServe: portability and ablation",
+      "evidence": "Vendor verified; experimental setup secondary source only",
+      "reference": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "paper_reference": "https://www.chapterpal.com/s/i6t2h14v/deltaserve-host-agnostic-co-serving-of-inference-and-fine-tuning-for-llms"
+    },
+    {
+      "name": "A100 40GB",
+      "memory": 40,
+      "memory_type": "HBM2",
+      "architecture": "Ampere",
+      "runtime": "CUDA",
+      "form": "module",
+      "paper": "DeltaServe: four-GPU testbed",
+      "evidence": "Vendor verified; experimental setup secondary source only; form factor unspecified",
+      "reference": "https://developer.nvidia.com/blog/nvidia-ampere-architecture-in-depth/",
+      "paper_reference": "https://www.chapterpal.com/s/i6t2h14v/deltaserve-host-agnostic-co-serving-of-inference-and-fine-tuning-for-llms"
+    },
+    {
+      "name": "AMD MI300X",
+      "memory": 192,
+      "memory_type": "HBM3",
+      "architecture": "CDNA 3",
+      "runtime": "ROCm",
+      "form": "oam",
+      "paper": "98× Semantic Router; two vLLM instances + router",
+      "evidence": "Primary paper §V-A/Table III and vendor verified",
+      "reference": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
+      "paper_reference": "https://arxiv.org/html/2603.12646v1"
+    },
+    {
+      "name": "RTX 3070 (README label)",
+      "memory": 8,
+      "memory_type": "GiB available",
+      "architecture": "Ampere",
+      "runtime": "CUDA",
+      "form": "mobile",
+      "paper": "Prima.cpp README D2 laptop",
+      "evidence": "Project README Table 1; memory available, not necessarily nominal capacity",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    },
+    {
+      "name": "RTX 2080 Ti",
+      "memory": 11,
+      "memory_type": "GiB available",
+      "architecture": "Turing",
+      "runtime": "CUDA",
+      "form": "desktop",
+      "paper": "Prima.cpp README D3 desktop",
+      "evidence": "Project README Table 1",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    },
+    {
+      "name": "GTX 1080 Ti",
+      "memory": 11,
+      "memory_type": "GB nominal (variant to verify)",
+      "architecture": "Pascal",
+      "runtime": "CUDA",
+      "form": "desktop",
+      "paper": "Prima.cpp candidate",
+      "evidence": "Earlier-discussion candidate; paper testbed membership not reverified",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    },
+    {
+      "name": "RTX 3060 Laptop",
+      "memory": 6,
+      "memory_type": "GB nominal (variant to verify)",
+      "architecture": "Ampere",
+      "runtime": "CUDA",
+      "form": "mobile",
+      "paper": "Prima.cpp candidate",
+      "evidence": "Earlier-discussion candidate; paper testbed membership not reverified",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    },
+    {
+      "name": "RTX 4060 Ti (8GB)",
+      "memory": 8,
+      "memory_type": "GB nominal (variant to verify)",
+      "architecture": "Ada Lovelace",
+      "runtime": "CUDA",
+      "form": "desktop",
+      "paper": "Prima.cpp candidate",
+      "evidence": "Earlier-discussion candidate; paper testbed membership not reverified",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    },
+    {
+      "name": "RTX 3090",
+      "memory": 24,
+      "memory_type": "GB nominal (variant to verify)",
+      "architecture": "Ampere",
+      "runtime": "CUDA",
+      "form": "desktop",
+      "paper": "Prima.cpp candidate",
+      "evidence": "Earlier-discussion candidate; paper testbed membership not reverified",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    },
+    {
+      "name": "RTX 4090 Laptop",
+      "memory": 16,
+      "memory_type": "GB nominal (variant to verify)",
+      "architecture": "Ada Lovelace",
+      "runtime": "CUDA",
+      "form": "mobile",
+      "paper": "Prima.cpp candidate",
+      "evidence": "Earlier-discussion candidate; paper testbed membership not reverified",
+      "reference": "https://github.com/OpenCPIL/prima.cpp",
+      "paper_reference": "https://github.com/OpenCPIL/prima.cpp"
+    }
+  ]
+}
